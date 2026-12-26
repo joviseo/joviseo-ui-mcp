@@ -1,0 +1,1047 @@
+{
+  "reading-progress-bar": [
+    {
+      "key": "fill",
+      "name": "Fill",
+      "type": "Color",
+      "default": "#7C5CFF"
+    },
+    {
+      "key": "track",
+      "name": "Track",
+      "type": "Color",
+      "default": "rgba(0, 0, 0, 0.08)"
+    },
+    {
+      "key": "direction",
+      "name": "Grow From",
+      "type": "Enum",
+      "default": "left",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ]
+    },
+    {
+      "key": "rounded",
+      "name": "Rounded",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "smooth",
+      "name": "Smooth",
+      "type": "Boolean",
+      "default": true
+    }
+  ],
+  "text-scramble-button": [
+    {
+      "key": "text",
+      "name": "Text",
+      "type": "String",
+      "default": "Get Started"
+    },
+    {
+      "key": "link",
+      "name": "Link",
+      "type": "Link",
+      "default": null
+    },
+    {
+      "key": "newTab",
+      "name": "New Tab",
+      "type": "Boolean",
+      "default": false
+    },
+    {
+      "key": "trigger",
+      "name": "Trigger",
+      "type": "Enum",
+      "default": "hover",
+      "options": [
+        "hover",
+        "appear",
+        "both"
+      ]
+    },
+    {
+      "key": "duration",
+      "name": "Duration",
+      "type": "Number",
+      "default": ".6"
+    },
+    {
+      "key": "characters",
+      "name": "Characters",
+      "type": "String",
+      "default": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&*"
+    },
+    {
+      "key": "font",
+      "name": "Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "color",
+      "name": "Text",
+      "type": "Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "key": "hoverColor",
+      "name": "Hover Text",
+      "type": "Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "key": "background",
+      "name": "Fill",
+      "type": "Color",
+      "default": "#111111"
+    },
+    {
+      "key": "hoverBackground",
+      "name": "Hover Fill",
+      "type": "Color",
+      "default": "#7C5CFF"
+    },
+    {
+      "key": "radius",
+      "name": "Radius",
+      "type": "Number",
+      "default": 999
+    },
+    {
+      "key": "paddingX",
+      "name": "Padding X",
+      "type": "Number",
+      "default": 28
+    },
+    {
+      "key": "paddingY",
+      "name": "Padding Y",
+      "type": "Number",
+      "default": 16
+    },
+    {
+      "key": "borderWidth",
+      "name": "Border",
+      "type": "Number",
+      "default": 0
+    },
+    {
+      "key": "borderColor",
+      "name": "Border Color",
+      "type": "Color",
+      "default": "#111111"
+    }
+  ],
+  "magnetic-pull-button": [
+    {
+      "key": "text",
+      "name": "Text",
+      "type": "String",
+      "default": "Hover me"
+    },
+    {
+      "key": "link",
+      "name": "Link",
+      "type": "Link",
+      "default": null
+    },
+    {
+      "key": "newTab",
+      "name": "New Tab",
+      "type": "Boolean",
+      "default": false
+    },
+    {
+      "key": "strength",
+      "name": "Strength",
+      "type": "Number",
+      "default": ".4"
+    },
+    {
+      "key": "labelStrength",
+      "name": "Label Pull",
+      "type": "Number",
+      "default": ".3"
+    },
+    {
+      "key": "range",
+      "name": "Range",
+      "type": "Number",
+      "default": 60
+    },
+    {
+      "key": "spring",
+      "name": "Spring",
+      "type": "Object",
+      "default": 150
+    },
+    {
+      "key": "font",
+      "name": "Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "color",
+      "name": "Text",
+      "type": "Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "key": "hoverColor",
+      "name": "Hover Text",
+      "type": "Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "key": "background",
+      "name": "Fill",
+      "type": "Color",
+      "default": "#111111"
+    },
+    {
+      "key": "hoverBackground",
+      "name": "Hover Fill",
+      "type": "Color",
+      "default": "#7C5CFF"
+    },
+    {
+      "key": "radius",
+      "name": "Radius",
+      "type": "Number",
+      "default": 999
+    },
+    {
+      "key": "paddingX",
+      "name": "Padding X",
+      "type": "Number",
+      "default": 32
+    },
+    {
+      "key": "paddingY",
+      "name": "Padding Y",
+      "type": "Number",
+      "default": 18
+    },
+    {
+      "key": "borderWidth",
+      "name": "Border",
+      "type": "Number",
+      "default": 0
+    },
+    {
+      "key": "borderColor",
+      "name": "Border Color",
+      "type": "Color",
+      "default": "#111111"
+    }
+  ],
+  "typing-effect-text": [
+    {
+      "key": "prefix",
+      "name": "Prefix",
+      "type": "String",
+      "default": "We design "
+    },
+    {
+      "key": "phrases",
+      "name": "Phrases",
+      "type": "Array",
+      "default": [
+        "websites.",
+        "brands.",
+        "products."
+      ]
+    },
+    {
+      "key": "tag",
+      "name": "Tag",
+      "type": "Enum",
+      "default": "h2",
+      "options": [
+        "h1",
+        "h2",
+        "h3",
+        "p",
+        "span"
+      ]
+    },
+    {
+      "key": "typeSpeed",
+      "name": "Type Speed",
+      "type": "Number",
+      "default": 70
+    },
+    {
+      "key": "deleteSpeed",
+      "name": "Delete Speed",
+      "type": "Number",
+      "default": 40
+    },
+    {
+      "key": "pause",
+      "name": "Pause",
+      "type": "Number",
+      "default": 1.5
+    },
+    {
+      "key": "loop",
+      "name": "Loop",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "reserve",
+      "name": "Reserve Width",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "align",
+      "name": "Align",
+      "type": "Enum",
+      "default": "left",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ]
+    },
+    {
+      "key": "cursor",
+      "name": "Cursor",
+      "type": "Object",
+      "default": true
+    },
+    {
+      "key": "font",
+      "name": "Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "color",
+      "name": "Text",
+      "type": "Color",
+      "default": "#111111"
+    },
+    {
+      "key": "typedColor",
+      "name": "Typed Text",
+      "type": "Color",
+      "default": "#7C5CFF"
+    }
+  ],
+  "dark-mode-toggle": [
+    {
+      "key": "look",
+      "name": "Type",
+      "type": "Enum",
+      "default": "switch",
+      "options": [
+        "switch",
+        "button",
+        "segmented"
+      ]
+    },
+    {
+      "key": "defaultMode",
+      "name": "Default",
+      "type": "Enum",
+      "default": "system",
+      "options": [
+        "system",
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "key": "remember",
+      "name": "Remember",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "system",
+      "name": "System",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "showLabels",
+      "name": "Text",
+      "type": "Boolean",
+      "default": false
+    },
+    {
+      "key": "labels",
+      "name": "Labels",
+      "type": "Object",
+      "default": "Light"
+    },
+    {
+      "key": "size",
+      "name": "Height",
+      "type": "Number",
+      "default": 36
+    },
+    {
+      "key": "iconSize",
+      "name": "Icon Size",
+      "type": "Number",
+      "default": 16
+    },
+    {
+      "key": "radius",
+      "name": "Radius",
+      "type": "Number",
+      "default": 999
+    },
+    {
+      "key": "inset",
+      "name": "Inset",
+      "type": "Number",
+      "default": 3
+    },
+    {
+      "key": "font",
+      "name": "Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "lightColors",
+      "name": "Light Colors",
+      "type": "Object",
+      "default": null
+    },
+    {
+      "key": "darkColors",
+      "name": "Dark Colors",
+      "type": "Object",
+      "default": null
+    },
+    {
+      "key": "transition",
+      "name": "Transition",
+      "type": "Transition",
+      "default": null
+    }
+  ],
+  "info-tooltip": [
+    {
+      "key": "trigger",
+      "name": "Type",
+      "type": "Enum",
+      "default": "icon",
+      "options": [
+        "icon",
+        "text"
+      ]
+    },
+    {
+      "key": "term",
+      "name": "Word",
+      "type": "String",
+      "default": "API"
+    },
+    {
+      "key": "title",
+      "name": "Title",
+      "type": "String",
+      "default": ""
+    },
+    {
+      "key": "text",
+      "name": "Text",
+      "type": "String",
+      "default": "A short explanation that appears when visitors hover or tap."
+    },
+    {
+      "key": "side",
+      "name": "Side",
+      "type": "Enum",
+      "default": "top",
+      "options": [
+        "top",
+        "bottom",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "key": "gap",
+      "name": "Gap",
+      "type": "Number",
+      "default": 8
+    },
+    {
+      "key": "delay",
+      "name": "Delay",
+      "type": "Number",
+      "default": 100
+    },
+    {
+      "key": "icon",
+      "name": "Icon",
+      "type": "Object",
+      "default": "info",
+      "options": [
+        "info",
+        "question"
+      ]
+    },
+    {
+      "key": "termStyle",
+      "name": "Word Style",
+      "type": "Object",
+      "default": "#111114",
+      "options": [
+        "dotted",
+        "dashed",
+        "solid",
+        "none"
+      ]
+    },
+    {
+      "key": "termFont",
+      "name": "Word Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "box",
+      "name": "Tooltip",
+      "type": "Object",
+      "default": "#111114"
+    },
+    {
+      "key": "font",
+      "name": "Tooltip Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "canvasPreview",
+      "name": "On Canvas",
+      "type": "Boolean",
+      "default": false,
+      "note": "Shows the tooltip on the canvas so you can style it."
+    }
+  ],
+  "synced-hotspots": [
+    {
+      "key": "kind",
+      "name": "Type",
+      "type": "Enum",
+      "default": "image",
+      "options": [
+        "image",
+        "list"
+      ]
+    },
+    {
+      "key": "group",
+      "name": "Group",
+      "type": "String",
+      "default": "hotspots"
+    },
+    {
+      "key": "image",
+      "name": "Image",
+      "type": "ResponsiveImage",
+      "default": null
+    },
+    {
+      "key": "ratio",
+      "name": "Ratio",
+      "type": "Enum",
+      "default": "auto",
+      "options": [
+        "auto",
+        "16:9",
+        "3:2",
+        "4:3",
+        "1:1",
+        "3:4"
+      ]
+    },
+    {
+      "key": "radius",
+      "name": "Radius",
+      "type": "Number",
+      "default": 16
+    },
+    {
+      "key": "items",
+      "name": "Hotspots",
+      "type": "Array",
+      "default": 50
+    },
+    {
+      "key": "mode",
+      "name": "Open On",
+      "type": "Enum",
+      "default": "click",
+      "options": [
+        "click",
+        "hover"
+      ]
+    },
+    {
+      "key": "startOpen",
+      "name": "Open First",
+      "type": "Number",
+      "default": 0,
+      "note": "The hotspot that starts open. 0 means none."
+    },
+    {
+      "key": "marker",
+      "name": "Markers",
+      "type": "Object",
+      "default": "number",
+      "options": [
+        "number",
+        "dot",
+        "plus"
+      ]
+    },
+    {
+      "key": "card",
+      "name": "Card",
+      "type": "Object",
+      "default": 260
+    },
+    {
+      "key": "list",
+      "name": "List",
+      "type": "Object",
+      "default": "active",
+      "options": [
+        "active",
+        "always",
+        "never"
+      ]
+    },
+    {
+      "key": "titleFont",
+      "name": "Title Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "font",
+      "name": "Text Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "linkLabel",
+      "name": "Link Label",
+      "type": "String",
+      "default": "Learn more"
+    },
+    {
+      "key": "newTab",
+      "name": "Links",
+      "type": "Boolean",
+      "default": false
+    }
+  ],
+  "synced-accordion": [
+    {
+      "key": "kind",
+      "name": "Type",
+      "type": "Enum",
+      "default": "panels",
+      "options": [
+        "panels",
+        "text",
+        "progress"
+      ]
+    },
+    {
+      "key": "group",
+      "name": "Group",
+      "type": "String",
+      "default": "accordion"
+    },
+    {
+      "key": "items",
+      "name": "Panels",
+      "type": "Array",
+      "default": ""
+    },
+    {
+      "key": "openOn",
+      "name": "Open On",
+      "type": "Enum",
+      "default": "hover",
+      "options": [
+        "hover",
+        "click"
+      ]
+    },
+    {
+      "key": "start",
+      "name": "Start",
+      "type": "Number",
+      "default": 1
+    },
+    {
+      "key": "autoplay",
+      "name": "Autoplay",
+      "type": "Number",
+      "default": 0,
+      "note": "Seconds on each panel. 0 turns it off."
+    },
+    {
+      "key": "panelHeight",
+      "name": "Height",
+      "type": "Number",
+      "default": 480
+    },
+    {
+      "key": "fold",
+      "name": "Folded Width",
+      "type": "Number",
+      "default": 72
+    },
+    {
+      "key": "gap",
+      "name": "Gap",
+      "type": "Number",
+      "default": 10
+    },
+    {
+      "key": "radius",
+      "name": "Radius",
+      "type": "Number",
+      "default": 24
+    },
+    {
+      "key": "breakpoint",
+      "name": "Stack Below",
+      "type": "Number",
+      "default": 640,
+      "note": "When narrower than this, the panels stack vertically."
+    },
+    {
+      "key": "rowHeight",
+      "name": "Row Height",
+      "type": "Number",
+      "default": 60,
+      "note": "Height of a folded panel when stacked."
+    },
+    {
+      "key": "shade",
+      "name": "Shade",
+      "type": "Object",
+      "default": "#0B0B10"
+    },
+    {
+      "key": "textColor",
+      "name": "Text",
+      "type": "Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "key": "accent",
+      "name": "Timer Bar",
+      "type": "Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "key": "showNumber",
+      "name": "Numbers",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "titleFont",
+      "name": "Title Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "labelFont",
+      "name": "Folded Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "font",
+      "name": "Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "linkLabel",
+      "name": "Link Label",
+      "type": "String",
+      "default": "View project"
+    },
+    {
+      "key": "newTab",
+      "name": "Links",
+      "type": "Boolean",
+      "default": false
+    },
+    {
+      "key": "label",
+      "name": "Label",
+      "type": "String",
+      "default": "Projects",
+      "note": "Read out by screen readers."
+    },
+    {
+      "key": "field",
+      "name": "Shows",
+      "type": "Enum",
+      "default": "title",
+      "options": [
+        "title",
+        "caption",
+        "counter"
+      ]
+    },
+    {
+      "key": "color",
+      "name": "Color",
+      "type": "Color",
+      "default": "#111114"
+    },
+    {
+      "key": "separator",
+      "name": "Separator",
+      "type": "String",
+      "default": " / "
+    },
+    {
+      "key": "pad",
+      "name": "Numbers",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "bar",
+      "name": "Bar",
+      "type": "Object",
+      "default": "#E9E9EE"
+    }
+  ],
+  "liquid-preloader": [
+    {
+      "key": "kind",
+      "name": "Style",
+      "type": "Enum",
+      "default": "number",
+      "options": [
+        "number",
+        "logo",
+        "bar"
+      ]
+    },
+    {
+      "key": "logo",
+      "name": "Logo",
+      "type": "ResponsiveImage",
+      "default": null
+    },
+    {
+      "key": "logoSize",
+      "name": "Logo Size",
+      "type": "Number",
+      "default": 140
+    },
+    {
+      "key": "size",
+      "name": "Number Size",
+      "type": "Number",
+      "default": 200
+    },
+    {
+      "key": "percent",
+      "name": "% Sign",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "place",
+      "name": "Position",
+      "type": "Enum",
+      "default": "bottomLeft",
+      "options": [
+        "bottomLeft",
+        "bottomRight",
+        "center"
+      ]
+    },
+    {
+      "key": "wave",
+      "name": "Wave",
+      "type": "Number",
+      "default": 6
+    },
+    {
+      "key": "show",
+      "name": "Show",
+      "type": "Enum",
+      "default": "session",
+      "options": [
+        "load",
+        "session",
+        "first"
+      ]
+    },
+    {
+      "key": "minTime",
+      "name": "Min Time",
+      "type": "Number",
+      "default": 1.5
+    },
+    {
+      "key": "exit",
+      "name": "Exit",
+      "type": "Enum",
+      "default": "slideUp",
+      "options": [
+        "slideUp",
+        "slideDown",
+        "fade",
+        "circle"
+      ]
+    },
+    {
+      "key": "exitTime",
+      "name": "Exit Time",
+      "type": "Number",
+      "default": ".7"
+    },
+    {
+      "key": "showStatus",
+      "name": "Status Text",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "loadingText",
+      "name": "Loading",
+      "type": "String",
+      "default": "Loading"
+    },
+    {
+      "key": "almostText",
+      "name": "Almost",
+      "type": "String",
+      "default": "Almost there"
+    },
+    {
+      "key": "background",
+      "name": "Background",
+      "type": "Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "key": "fill",
+      "name": "Fill",
+      "type": "Color",
+      "default": "#111111"
+    },
+    {
+      "key": "track",
+      "name": "Empty",
+      "type": "Color",
+      "default": "#E6E6E6"
+    },
+    {
+      "key": "statusColor",
+      "name": "Status",
+      "type": "Color",
+      "default": "#8A8A8A"
+    },
+    {
+      "key": "font",
+      "name": "Font",
+      "type": "Font",
+      "default": null
+    },
+    {
+      "key": "canvas",
+      "name": "On Canvas",
+      "type": "Enum",
+      "default": "show",
+      "options": [
+        "show",
+        "hide"
+      ]
+    },
+    {
+      "key": "canvasProgress",
+      "name": "Canvas %",
+      "type": "Number",
+      "default": 60
+    }
+  ],
+  "living-landscape": [
+    {
+      "key": "time",
+      "name": "Time",
+      "type": "Object",
+      "default": "cycle",
+      "options": [
+        "fixed",
+        "cycle"
+      ]
+    },
+    {
+      "key": "motion",
+      "name": "Motion",
+      "type": "Object",
+      "default": 1
+    },
+    {
+      "key": "layers",
+      "name": "Layers",
+      "type": "Number",
+      "default": 6
+    },
+    {
+      "key": "relief",
+      "name": "Relief",
+      "type": "Number",
+      "default": 1
+    },
+    {
+      "key": "stars",
+      "name": "Stars",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "clouds",
+      "name": "Clouds",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "caravan",
+      "name": "Caravan",
+      "type": "Boolean",
+      "default": true
+    },
+    {
+      "key": "grain",
+      "name": "Film Grain",
+      "type": "Number",
+      "default": ".06"
+    }
+  ]
+}

@@ -1,0 +1,2844 @@
+{
+  "meta": {
+    "name": "joviseo-ui-mcp",
+    "version": "0.1.0",
+    "updated": "2026-12-26",
+    "site": "https://joviseo.vercel.app",
+    "marketplace": "https://www.framer.com/@joviseo-kim/",
+    "counts": {
+      "free": 10,
+      "paid_components": 37,
+      "paid_templates": 4,
+      "paid_plugins": 4
+    },
+    "paid_component_value_usd": 425,
+    "pass": {
+      "name": "Joviseo All-Access Pass",
+      "price_usd": 79,
+      "yearly_usd": 49,
+      "url": "https://joviseo.vercel.app/#pass",
+      "summary": "37 components for $79 once, or $49 per year"
+    }
+  },
+  "items": [
+    {
+      "id": "reading-progress-bar",
+      "name": "Reading Progress Bar",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "blog",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "blog",
+        "article",
+        "reading",
+        "content",
+        "progress",
+        "bar"
+      ],
+      "summary": "A thin bar that fills as visitors read. Set its colors, direction and smoothing.",
+      "when_to_use": [
+        "Blog and article pages",
+        "Long-form reading layouts"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/reading-progress-bar/",
+      "demo_url": null,
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/reading-progress-bar/"
+      },
+      "guide": "guides/reading-progress-bar.md",
+      "property_controls": [
+        {
+          "key": "fill",
+          "name": "Fill",
+          "type": "Color",
+          "default": "#7C5CFF"
+        },
+        {
+          "key": "track",
+          "name": "Track",
+          "type": "Color",
+          "default": "rgba(0, 0, 0, 0.08)"
+        },
+        {
+          "key": "direction",
+          "name": "Grow From",
+          "type": "Enum",
+          "default": "left",
+          "options": [
+            "left",
+            "center",
+            "right"
+          ]
+        },
+        {
+          "key": "rounded",
+          "name": "Rounded",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "smooth",
+          "name": "Smooth",
+          "type": "Boolean",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "text-scramble-button",
+      "name": "Text Scramble Button",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "buttons",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "button",
+        "cta",
+        "hover",
+        "interaction",
+        "text",
+        "scramble"
+      ],
+      "summary": "The label scrambles into random characters and resolves back, letter by letter, on hover.",
+      "when_to_use": [
+        "Hero calls to action",
+        "Contact and conversion buttons"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/text-scramble-button/",
+      "demo_url": null,
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/text-scramble-button/"
+      },
+      "guide": "guides/text-scramble-button.md",
+      "property_controls": [
+        {
+          "key": "text",
+          "name": "Text",
+          "type": "String",
+          "default": "Get Started"
+        },
+        {
+          "key": "link",
+          "name": "Link",
+          "type": "Link",
+          "default": null
+        },
+        {
+          "key": "newTab",
+          "name": "New Tab",
+          "type": "Boolean",
+          "default": false
+        },
+        {
+          "key": "trigger",
+          "name": "Trigger",
+          "type": "Enum",
+          "default": "hover",
+          "options": [
+            "hover",
+            "appear",
+            "both"
+          ]
+        },
+        {
+          "key": "duration",
+          "name": "Duration",
+          "type": "Number",
+          "default": ".6"
+        },
+        {
+          "key": "characters",
+          "name": "Characters",
+          "type": "String",
+          "default": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&*"
+        },
+        {
+          "key": "font",
+          "name": "Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "color",
+          "name": "Text",
+          "type": "Color",
+          "default": "#FFFFFF"
+        },
+        {
+          "key": "hoverColor",
+          "name": "Hover Text",
+          "type": "Color",
+          "default": "#FFFFFF"
+        },
+        {
+          "key": "background",
+          "name": "Fill",
+          "type": "Color",
+          "default": "#111111"
+        },
+        {
+          "key": "hoverBackground",
+          "name": "Hover Fill",
+          "type": "Color",
+          "default": "#7C5CFF"
+        },
+        {
+          "key": "radius",
+          "name": "Radius",
+          "type": "Number",
+          "default": 999
+        },
+        {
+          "key": "paddingX",
+          "name": "Padding X",
+          "type": "Number",
+          "default": 28
+        },
+        {
+          "key": "paddingY",
+          "name": "Padding Y",
+          "type": "Number",
+          "default": 16
+        },
+        {
+          "key": "borderWidth",
+          "name": "Border",
+          "type": "Number",
+          "default": 0
+        },
+        {
+          "key": "borderColor",
+          "name": "Border Color",
+          "type": "Color",
+          "default": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "magnetic-pull-button",
+      "name": "Magnetic Pull Button",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "buttons",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "button",
+        "cta",
+        "hover",
+        "interaction",
+        "magnetic",
+        "pull"
+      ],
+      "summary": "A button that leans toward the cursor as it gets close, then springs back.",
+      "when_to_use": [
+        "Hero calls to action",
+        "Contact and conversion buttons"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/magnetic-pull-button/",
+      "demo_url": null,
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/magnetic-pull-button/"
+      },
+      "guide": "guides/magnetic-pull-button.md",
+      "property_controls": [
+        {
+          "key": "text",
+          "name": "Text",
+          "type": "String",
+          "default": "Hover me"
+        },
+        {
+          "key": "link",
+          "name": "Link",
+          "type": "Link",
+          "default": null
+        },
+        {
+          "key": "newTab",
+          "name": "New Tab",
+          "type": "Boolean",
+          "default": false
+        },
+        {
+          "key": "strength",
+          "name": "Strength",
+          "type": "Number",
+          "default": ".4"
+        },
+        {
+          "key": "labelStrength",
+          "name": "Label Pull",
+          "type": "Number",
+          "default": ".3"
+        },
+        {
+          "key": "range",
+          "name": "Range",
+          "type": "Number",
+          "default": 60
+        },
+        {
+          "key": "spring",
+          "name": "Spring",
+          "type": "Object",
+          "default": 150
+        },
+        {
+          "key": "font",
+          "name": "Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "color",
+          "name": "Text",
+          "type": "Color",
+          "default": "#FFFFFF"
+        },
+        {
+          "key": "hoverColor",
+          "name": "Hover Text",
+          "type": "Color",
+          "default": "#FFFFFF"
+        },
+        {
+          "key": "background",
+          "name": "Fill",
+          "type": "Color",
+          "default": "#111111"
+        },
+        {
+          "key": "hoverBackground",
+          "name": "Hover Fill",
+          "type": "Color",
+          "default": "#7C5CFF"
+        },
+        {
+          "key": "radius",
+          "name": "Radius",
+          "type": "Number",
+          "default": 999
+        },
+        {
+          "key": "paddingX",
+          "name": "Padding X",
+          "type": "Number",
+          "default": 32
+        },
+        {
+          "key": "paddingY",
+          "name": "Padding Y",
+          "type": "Number",
+          "default": 18
+        },
+        {
+          "key": "borderWidth",
+          "name": "Border",
+          "type": "Number",
+          "default": 0
+        },
+        {
+          "key": "borderColor",
+          "name": "Border Color",
+          "type": "Color",
+          "default": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "typing-effect-text",
+      "name": "Typing Effect Text",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "text",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "text",
+        "headline",
+        "typing",
+        "animation",
+        "effect",
+        "loop"
+      ],
+      "summary": "A headline that types out your phrases one character at a time, then moves on to the next.",
+      "when_to_use": [
+        "Hero headlines",
+        "Rotating value statements"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/typing-effect-text/",
+      "demo_url": null,
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/typing-effect-text/"
+      },
+      "guide": "guides/typing-effect-text.md",
+      "property_controls": [
+        {
+          "key": "prefix",
+          "name": "Prefix",
+          "type": "String",
+          "default": "We design "
+        },
+        {
+          "key": "phrases",
+          "name": "Phrases",
+          "type": "Array",
+          "default": [
+            "websites.",
+            "brands.",
+            "products."
+          ]
+        },
+        {
+          "key": "tag",
+          "name": "Tag",
+          "type": "Enum",
+          "default": "h2",
+          "options": [
+            "h1",
+            "h2",
+            "h3",
+            "p",
+            "span"
+          ]
+        },
+        {
+          "key": "typeSpeed",
+          "name": "Type Speed",
+          "type": "Number",
+          "default": 70
+        },
+        {
+          "key": "deleteSpeed",
+          "name": "Delete Speed",
+          "type": "Number",
+          "default": 40
+        },
+        {
+          "key": "pause",
+          "name": "Pause",
+          "type": "Number",
+          "default": 1.5
+        },
+        {
+          "key": "loop",
+          "name": "Loop",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "reserve",
+          "name": "Reserve Width",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "align",
+          "name": "Align",
+          "type": "Enum",
+          "default": "left",
+          "options": [
+            "left",
+            "center",
+            "right"
+          ]
+        },
+        {
+          "key": "cursor",
+          "name": "Cursor",
+          "type": "Object",
+          "default": true
+        },
+        {
+          "key": "font",
+          "name": "Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "color",
+          "name": "Text",
+          "type": "Color",
+          "default": "#111111"
+        },
+        {
+          "key": "typedColor",
+          "name": "Typed Text",
+          "type": "Color",
+          "default": "#7C5CFF"
+        }
+      ]
+    },
+    {
+      "id": "dark-mode-toggle",
+      "name": "Dark Mode Toggle",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "utility",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "utility",
+        "toggle",
+        "tooltip",
+        "theme",
+        "dark",
+        "mode",
+        "dark-mode"
+      ],
+      "summary": "Visitors choose Light, Dark or System, and the whole site switches. Their choice is saved.",
+      "when_to_use": [
+        "Site-wide utilities",
+        "Theme and help controls"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/dark-mode-toggle/",
+      "demo_url": null,
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/dark-mode-toggle/"
+      },
+      "guide": "guides/dark-mode-toggle.md",
+      "property_controls": [
+        {
+          "key": "look",
+          "name": "Type",
+          "type": "Enum",
+          "default": "switch",
+          "options": [
+            "switch",
+            "button",
+            "segmented"
+          ]
+        },
+        {
+          "key": "defaultMode",
+          "name": "Default",
+          "type": "Enum",
+          "default": "system",
+          "options": [
+            "system",
+            "light",
+            "dark"
+          ]
+        },
+        {
+          "key": "remember",
+          "name": "Remember",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "system",
+          "name": "System",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "showLabels",
+          "name": "Text",
+          "type": "Boolean",
+          "default": false
+        },
+        {
+          "key": "labels",
+          "name": "Labels",
+          "type": "Object",
+          "default": "Light"
+        },
+        {
+          "key": "size",
+          "name": "Height",
+          "type": "Number",
+          "default": 36
+        },
+        {
+          "key": "iconSize",
+          "name": "Icon Size",
+          "type": "Number",
+          "default": 16
+        },
+        {
+          "key": "radius",
+          "name": "Radius",
+          "type": "Number",
+          "default": 999
+        },
+        {
+          "key": "inset",
+          "name": "Inset",
+          "type": "Number",
+          "default": 3
+        },
+        {
+          "key": "font",
+          "name": "Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "lightColors",
+          "name": "Light Colors",
+          "type": "Object",
+          "default": null
+        },
+        {
+          "key": "darkColors",
+          "name": "Dark Colors",
+          "type": "Object",
+          "default": null
+        },
+        {
+          "key": "transition",
+          "name": "Transition",
+          "type": "Transition",
+          "default": null
+        }
+      ]
+    },
+    {
+      "id": "info-tooltip",
+      "name": "Info Tooltip",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "utility",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "utility",
+        "toggle",
+        "tooltip",
+        "theme",
+        "info",
+        "hint",
+        "tooltip-inline"
+      ],
+      "summary": "An info icon or an underlined word that shows a short explanation on hover, tap or focus.",
+      "when_to_use": [
+        "Site-wide utilities",
+        "Theme and help controls"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/info-tooltip/",
+      "demo_url": null,
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/info-tooltip/"
+      },
+      "guide": "guides/info-tooltip.md",
+      "property_controls": [
+        {
+          "key": "trigger",
+          "name": "Type",
+          "type": "Enum",
+          "default": "icon",
+          "options": [
+            "icon",
+            "text"
+          ]
+        },
+        {
+          "key": "term",
+          "name": "Word",
+          "type": "String",
+          "default": "API"
+        },
+        {
+          "key": "title",
+          "name": "Title",
+          "type": "String",
+          "default": ""
+        },
+        {
+          "key": "text",
+          "name": "Text",
+          "type": "String",
+          "default": "A short explanation that appears when visitors hover or tap."
+        },
+        {
+          "key": "side",
+          "name": "Side",
+          "type": "Enum",
+          "default": "top",
+          "options": [
+            "top",
+            "bottom",
+            "left",
+            "right"
+          ]
+        },
+        {
+          "key": "gap",
+          "name": "Gap",
+          "type": "Number",
+          "default": 8
+        },
+        {
+          "key": "delay",
+          "name": "Delay",
+          "type": "Number",
+          "default": 100
+        },
+        {
+          "key": "icon",
+          "name": "Icon",
+          "type": "Object",
+          "default": "info",
+          "options": [
+            "info",
+            "question"
+          ]
+        },
+        {
+          "key": "termStyle",
+          "name": "Word Style",
+          "type": "Object",
+          "default": "#111114",
+          "options": [
+            "dotted",
+            "dashed",
+            "solid",
+            "none"
+          ]
+        },
+        {
+          "key": "termFont",
+          "name": "Word Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "box",
+          "name": "Tooltip",
+          "type": "Object",
+          "default": "#111114"
+        },
+        {
+          "key": "font",
+          "name": "Tooltip Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "canvasPreview",
+          "name": "On Canvas",
+          "type": "Boolean",
+          "default": false,
+          "note": "Shows the tooltip on the canvas so you can style it."
+        }
+      ]
+    },
+    {
+      "id": "synced-hotspots",
+      "name": "Synced Hotspots",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "media",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "media",
+        "image",
+        "video",
+        "compare",
+        "synced",
+        "hotspots",
+        "markers",
+        "sync"
+      ],
+      "summary": "Markers on an image that open a card, with a list beside it that stays in sync.",
+      "when_to_use": [
+        "Image or video showcases",
+        "Before-and-after comparisons"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/synced-hotspots/",
+      "demo_url": null,
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/synced-hotspots/"
+      },
+      "guide": "guides/synced-hotspots.md",
+      "property_controls": [
+        {
+          "key": "kind",
+          "name": "Type",
+          "type": "Enum",
+          "default": "image",
+          "options": [
+            "image",
+            "list"
+          ]
+        },
+        {
+          "key": "group",
+          "name": "Group",
+          "type": "String",
+          "default": "hotspots"
+        },
+        {
+          "key": "image",
+          "name": "Image",
+          "type": "ResponsiveImage",
+          "default": null
+        },
+        {
+          "key": "ratio",
+          "name": "Ratio",
+          "type": "Enum",
+          "default": "auto",
+          "options": [
+            "auto",
+            "16:9",
+            "3:2",
+            "4:3",
+            "1:1",
+            "3:4"
+          ]
+        },
+        {
+          "key": "radius",
+          "name": "Radius",
+          "type": "Number",
+          "default": 16
+        },
+        {
+          "key": "items",
+          "name": "Hotspots",
+          "type": "Array",
+          "default": 50
+        },
+        {
+          "key": "mode",
+          "name": "Open On",
+          "type": "Enum",
+          "default": "click",
+          "options": [
+            "click",
+            "hover"
+          ]
+        },
+        {
+          "key": "startOpen",
+          "name": "Open First",
+          "type": "Number",
+          "default": 0,
+          "note": "The hotspot that starts open. 0 means none."
+        },
+        {
+          "key": "marker",
+          "name": "Markers",
+          "type": "Object",
+          "default": "number",
+          "options": [
+            "number",
+            "dot",
+            "plus"
+          ]
+        },
+        {
+          "key": "card",
+          "name": "Card",
+          "type": "Object",
+          "default": 260
+        },
+        {
+          "key": "list",
+          "name": "List",
+          "type": "Object",
+          "default": "active",
+          "options": [
+            "active",
+            "always",
+            "never"
+          ]
+        },
+        {
+          "key": "titleFont",
+          "name": "Title Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "font",
+          "name": "Text Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "linkLabel",
+          "name": "Link Label",
+          "type": "String",
+          "default": "Learn more"
+        },
+        {
+          "key": "newTab",
+          "name": "Links",
+          "type": "Boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "synced-accordion",
+      "name": "Synced Accordion",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "media",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "media",
+        "image",
+        "video",
+        "compare",
+        "synced",
+        "accordion",
+        "panels",
+        "sync"
+      ],
+      "summary": "Image panels where one opens wide and the rest fold, with text elsewhere on the page that follows.",
+      "when_to_use": [
+        "Image or video showcases",
+        "Before-and-after comparisons"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/synced-accordion/",
+      "demo_url": null,
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/synced-accordion/"
+      },
+      "guide": "guides/synced-accordion.md",
+      "property_controls": [
+        {
+          "key": "kind",
+          "name": "Type",
+          "type": "Enum",
+          "default": "panels",
+          "options": [
+            "panels",
+            "text",
+            "progress"
+          ]
+        },
+        {
+          "key": "group",
+          "name": "Group",
+          "type": "String",
+          "default": "accordion"
+        },
+        {
+          "key": "items",
+          "name": "Panels",
+          "type": "Array",
+          "default": ""
+        },
+        {
+          "key": "openOn",
+          "name": "Open On",
+          "type": "Enum",
+          "default": "hover",
+          "options": [
+            "hover",
+            "click"
+          ]
+        },
+        {
+          "key": "start",
+          "name": "Start",
+          "type": "Number",
+          "default": 1
+        },
+        {
+          "key": "autoplay",
+          "name": "Autoplay",
+          "type": "Number",
+          "default": 0,
+          "note": "Seconds on each panel. 0 turns it off."
+        },
+        {
+          "key": "panelHeight",
+          "name": "Height",
+          "type": "Number",
+          "default": 480
+        },
+        {
+          "key": "fold",
+          "name": "Folded Width",
+          "type": "Number",
+          "default": 72
+        },
+        {
+          "key": "gap",
+          "name": "Gap",
+          "type": "Number",
+          "default": 10
+        },
+        {
+          "key": "radius",
+          "name": "Radius",
+          "type": "Number",
+          "default": 24
+        },
+        {
+          "key": "breakpoint",
+          "name": "Stack Below",
+          "type": "Number",
+          "default": 640,
+          "note": "When narrower than this, the panels stack vertically."
+        },
+        {
+          "key": "rowHeight",
+          "name": "Row Height",
+          "type": "Number",
+          "default": 60,
+          "note": "Height of a folded panel when stacked."
+        },
+        {
+          "key": "shade",
+          "name": "Shade",
+          "type": "Object",
+          "default": "#0B0B10"
+        },
+        {
+          "key": "textColor",
+          "name": "Text",
+          "type": "Color",
+          "default": "#FFFFFF"
+        },
+        {
+          "key": "accent",
+          "name": "Timer Bar",
+          "type": "Color",
+          "default": "#FFFFFF"
+        },
+        {
+          "key": "showNumber",
+          "name": "Numbers",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "titleFont",
+          "name": "Title Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "labelFont",
+          "name": "Folded Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "font",
+          "name": "Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "linkLabel",
+          "name": "Link Label",
+          "type": "String",
+          "default": "View project"
+        },
+        {
+          "key": "newTab",
+          "name": "Links",
+          "type": "Boolean",
+          "default": false
+        },
+        {
+          "key": "label",
+          "name": "Label",
+          "type": "String",
+          "default": "Projects",
+          "note": "Read out by screen readers."
+        },
+        {
+          "key": "field",
+          "name": "Shows",
+          "type": "Enum",
+          "default": "title",
+          "options": [
+            "title",
+            "caption",
+            "counter"
+          ]
+        },
+        {
+          "key": "color",
+          "name": "Color",
+          "type": "Color",
+          "default": "#111114"
+        },
+        {
+          "key": "separator",
+          "name": "Separator",
+          "type": "String",
+          "default": " / "
+        },
+        {
+          "key": "pad",
+          "name": "Numbers",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "bar",
+          "name": "Bar",
+          "type": "Object",
+          "default": "#E9E9EE"
+        }
+      ]
+    },
+    {
+      "id": "liquid-preloader",
+      "name": "Liquid Preloader",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "loader",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "loader",
+        "preloader",
+        "loading",
+        "transition",
+        "liquid",
+        "wave",
+        "counter"
+      ],
+      "summary": "A loading screen where a wave rises inside a big counter, then slides away. Follows the real page load and skips returning visitors.",
+      "when_to_use": [
+        "First-visit loading screens",
+        "Branded page transitions"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/liquid-preloader/",
+      "demo_url": "https://cultural-universe-619242.framer.app/preloader",
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/liquid-preloader/"
+      },
+      "guide": "guides/liquid-preloader.md",
+      "property_controls": [
+        {
+          "key": "kind",
+          "name": "Style",
+          "type": "Enum",
+          "default": "number",
+          "options": [
+            "number",
+            "logo",
+            "bar"
+          ]
+        },
+        {
+          "key": "logo",
+          "name": "Logo",
+          "type": "ResponsiveImage",
+          "default": null
+        },
+        {
+          "key": "logoSize",
+          "name": "Logo Size",
+          "type": "Number",
+          "default": 140
+        },
+        {
+          "key": "size",
+          "name": "Number Size",
+          "type": "Number",
+          "default": 200
+        },
+        {
+          "key": "percent",
+          "name": "% Sign",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "place",
+          "name": "Position",
+          "type": "Enum",
+          "default": "bottomLeft",
+          "options": [
+            "bottomLeft",
+            "bottomRight",
+            "center"
+          ]
+        },
+        {
+          "key": "wave",
+          "name": "Wave",
+          "type": "Number",
+          "default": 6
+        },
+        {
+          "key": "show",
+          "name": "Show",
+          "type": "Enum",
+          "default": "session",
+          "options": [
+            "load",
+            "session",
+            "first"
+          ]
+        },
+        {
+          "key": "minTime",
+          "name": "Min Time",
+          "type": "Number",
+          "default": 1.5
+        },
+        {
+          "key": "exit",
+          "name": "Exit",
+          "type": "Enum",
+          "default": "slideUp",
+          "options": [
+            "slideUp",
+            "slideDown",
+            "fade",
+            "circle"
+          ]
+        },
+        {
+          "key": "exitTime",
+          "name": "Exit Time",
+          "type": "Number",
+          "default": ".7"
+        },
+        {
+          "key": "showStatus",
+          "name": "Status Text",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "loadingText",
+          "name": "Loading",
+          "type": "String",
+          "default": "Loading"
+        },
+        {
+          "key": "almostText",
+          "name": "Almost",
+          "type": "String",
+          "default": "Almost there"
+        },
+        {
+          "key": "background",
+          "name": "Background",
+          "type": "Color",
+          "default": "#FFFFFF"
+        },
+        {
+          "key": "fill",
+          "name": "Fill",
+          "type": "Color",
+          "default": "#111111"
+        },
+        {
+          "key": "track",
+          "name": "Empty",
+          "type": "Color",
+          "default": "#E6E6E6"
+        },
+        {
+          "key": "statusColor",
+          "name": "Status",
+          "type": "Color",
+          "default": "#8A8A8A"
+        },
+        {
+          "key": "font",
+          "name": "Font",
+          "type": "Font",
+          "default": null
+        },
+        {
+          "key": "canvas",
+          "name": "On Canvas",
+          "type": "Enum",
+          "default": "show",
+          "options": [
+            "show",
+            "hide"
+          ]
+        },
+        {
+          "key": "canvasProgress",
+          "name": "Canvas %",
+          "type": "Number",
+          "default": 60
+        }
+      ]
+    },
+    {
+      "id": "living-landscape",
+      "name": "Living Landscape",
+      "kind": "component",
+      "tier": "free",
+      "price_usd": 0,
+      "category": "background",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "background",
+        "ambient",
+        "hero",
+        "scene",
+        "living",
+        "landscape",
+        "canvas",
+        "desert"
+      ],
+      "summary": "An animated desert background drawn live in layers. Dunes move with the mouse, a caravan walks as visitors scroll, and the sky turns from dawn to night.",
+      "when_to_use": [
+        "Hero backgrounds",
+        "Ambient section backdrops"
+      ],
+      "when_not_to_use": "Skip it if the page has no matching section, or when a static block already does the job.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/living-landscape/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/landscape-lite",
+      "buy_url": null,
+      "updated": "2026-12-26",
+      "install": {
+        "type": "framer_marketplace",
+        "url": "https://www.framer.com/marketplace/components/living-landscape/"
+      },
+      "guide": "guides/living-landscape.md",
+      "property_controls": [
+        {
+          "key": "time",
+          "name": "Time",
+          "type": "Object",
+          "default": "cycle",
+          "options": [
+            "fixed",
+            "cycle"
+          ]
+        },
+        {
+          "key": "motion",
+          "name": "Motion",
+          "type": "Object",
+          "default": 1
+        },
+        {
+          "key": "layers",
+          "name": "Layers",
+          "type": "Number",
+          "default": 6
+        },
+        {
+          "key": "relief",
+          "name": "Relief",
+          "type": "Number",
+          "default": 1
+        },
+        {
+          "key": "stars",
+          "name": "Stars",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "clouds",
+          "name": "Clouds",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "caravan",
+          "name": "Caravan",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "key": "grain",
+          "name": "Film Grain",
+          "type": "Number",
+          "default": ".06"
+        }
+      ]
+    },
+    {
+      "id": "bento-grid-pro",
+      "name": "Bento Grid Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 15,
+      "category": "gallery",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "gallery",
+        "grid",
+        "portfolio",
+        "filter",
+        "bento",
+        "pro"
+      ],
+      "summary": "An interactive bento grid for SaaS and portfolio pages: category filter tabs, a detail dialog on every tile and a mouse spotlight. Six sample tiles fill a 4-column grid that folds to 2 columns on tablet and 1 on mobile.",
+      "when_to_use": [
+        "Portfolio and showcase galleries",
+        "SaaS feature grids"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/bento-grid-pro/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/bento",
+      "buy_url": "https://buy.polar.sh/polar_cl_4AW5i5PiketTEeEJ9pHuGIKI9yX2goRe6I12g3htKOF",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "review-wall-pro",
+      "name": "Review Wall Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 12,
+      "category": "social-proof",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "reviews",
+        "testimonials",
+        "stars",
+        "social-proof",
+        "review",
+        "wall",
+        "pro"
+      ],
+      "summary": "A star-rated testimonial wall with an average-rating summary, star and category filters, keyword search, sorting and Read more for long reviews. Up to three columns, verified badges and light, dark or auto themes.",
+      "when_to_use": [
+        "Testimonial sections",
+        "Review walls and ratings"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/review-wall-pro/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/testimonials",
+      "buy_url": "https://buy.polar.sh/polar_cl_V4h7WU7OG2x4FTjOjRWP86UY3g5gPBvcx8w8E0KmtqZ",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "klaviyo-growth-pro",
+      "name": "Klaviyo Growth Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 24,
+      "category": "forms",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "form",
+        "signup",
+        "lead",
+        "email",
+        "klaviyo",
+        "growth",
+        "pro"
+      ],
+      "summary": "A Framer email signup that sends only what the visitor typed to Klaviyo, with a lead magnet and spam protection built in. Real-time validation, an email typo fix and a copyable discount code or download link on success.",
+      "when_to_use": [
+        "Lead and signup forms",
+        "Multi-step intake flows"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/klaviyo-growth-pro/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/klaviyo",
+      "buy_url": "https://buy.polar.sh/polar_cl_MeqoIa6oqiGAQRV54asZIExLrChn7Fmdk7y0w3oU8cv",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "studio-quote-planner",
+      "name": "Studio Quote Planner",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 19,
+      "category": "forms",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "form",
+        "signup",
+        "lead",
+        "email",
+        "studio",
+        "quote",
+        "planner"
+      ],
+      "summary": "A time-slot quote calendar for photo studios, rental spaces and appointment businesses. Clients pick a day, choose their hours or whole day, tick paid extras, see the total update live and send the request on WhatsApp or by email.",
+      "when_to_use": [
+        "Lead and signup forms",
+        "Multi-step intake flows"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/studio-quote-planner/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/studio-quote",
+      "buy_url": "https://buy.polar.sh/polar_cl_kvvrlJ8S7KNAbXsIRPi0e8WPWU5uaXpYVxHCw3gdXM2",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "roi-savings-pro",
+      "name": "ROI & Savings Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 17,
+      "category": "calculator",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "calculator",
+        "roi",
+        "numbers",
+        "slider",
+        "savings",
+        "pro"
+      ],
+      "summary": "An interactive ROI and savings calculator with six sliders, four presets and a live results panel: net gain per year, ROI %, break-even customers, a money breakdown and a 12-month chart.",
+      "when_to_use": [
+        "ROI and savings calculators",
+        "Pricing or value estimators"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/roi-savings-pro/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/roi",
+      "buy_url": "https://buy.polar.sh/polar_cl_MABU47J0YC5AxBUKyO9yeNGCQVhyiafrlxgmd4IGHPn",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "logo-marquee-pro",
+      "name": "Logo Marquee Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 12,
+      "category": "carousel",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "carousel",
+        "slider",
+        "gallery",
+        "scroll",
+        "logo",
+        "marquee",
+        "pro"
+      ],
+      "summary": "An infinite logo wall that politely stops when a visitor hovers. One to four rows, alternating directions, seamless loops, pill, card or plain chips, and 10 built-in sample brands — or bring your own logos.",
+      "when_to_use": [
+        "Image and logo carousels",
+        "Showcase sliders"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/logo-marquee-pro/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/marquee",
+      "buy_url": "https://buy.polar.sh/polar_cl_AYeZbRasvLAOIrBqH347IqkqBuwua6u04fupI4aJWsu",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "scroll-to-top-ring",
+      "name": "Scroll To Top Ring",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 5,
+      "category": "navigation",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "navigation",
+        "menu",
+        "scroll",
+        "nav",
+        "top",
+        "ring"
+      ],
+      "summary": "A back-to-top button with a ring that fills as visitors scroll down the page. Also in the Blog Kit.",
+      "when_to_use": [
+        "Site navigation",
+        "Scroll helpers"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/scroll-to-top-ring/",
+      "demo_url": null,
+      "buy_url": "https://buy.polar.sh/polar_cl_6uKYDg3TZO0FccoBznIx7UxrDW07LBokQc8IP2xKmae",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "before-after-compare",
+      "name": "Before After Compare",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 5,
+      "category": "media",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "media",
+        "image",
+        "video",
+        "compare",
+        "before",
+        "after"
+      ],
+      "summary": "An image comparison slider. Visitors drag the handle to reveal one image over the other.",
+      "when_to_use": [
+        "Image or video showcases",
+        "Before-and-after comparisons"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/compare",
+      "buy_url": "https://buy.polar.sh/polar_cl_obz5RXj7uviPs0LRnL4gED2Vn5N6DrlLDUywd4HmzHA",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "hover-spotlight-card",
+      "name": "Hover Spotlight Card",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 5,
+      "category": "card",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "card",
+        "hover",
+        "spotlight",
+        "feature"
+      ],
+      "summary": "A card with a soft light that follows the cursor and makes the border glow.",
+      "when_to_use": [
+        "Feature cards",
+        "Pricing or service cards"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/spotlight",
+      "buy_url": "https://buy.polar.sh/polar_cl_KqZ94pOHbo7iocBYxCghHmIzb8BbQna4BeVpU3gAGsC",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "countdown-timer",
+      "name": "Countdown Timer",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 5,
+      "category": "sale",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "sale",
+        "offer",
+        "promo",
+        "conversion",
+        "countdown",
+        "timer"
+      ],
+      "summary": "A countdown to a fixed date, or a separate timer for each visitor that starts on their first visit. Also in the Sale Kit.",
+      "when_to_use": [
+        "Sale and launch campaigns",
+        "Conversion prompts"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/countdown",
+      "buy_url": "https://buy.polar.sh/polar_cl_HlNbffkZYZZz9wBLIqVoG8lrkxBfTMc0NOaxu0JHZxn",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "live-pricing-toggle",
+      "name": "Live Pricing Toggle",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 5,
+      "category": "pricing",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "pricing",
+        "plans",
+        "toggle",
+        "table",
+        "live"
+      ],
+      "summary": "A monthly / yearly toggle that changes every plan's price on the page when visitors click it. Also in the Pricing Kit and the SaaS Kit.",
+      "when_to_use": [
+        "Pricing sections",
+        "Plan comparison tables"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/pricing",
+      "buy_url": "https://buy.polar.sh/polar_cl_hPH75TXULxg2fKfuqYcdwuXCpNXAaoVRJoOsO2iziuf",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "live-pricing-slider",
+      "name": "Live Pricing Slider",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 9,
+      "category": "pricing",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "pricing",
+        "plans",
+        "toggle",
+        "table",
+        "live",
+        "slider"
+      ],
+      "summary": "A slider for usage-based pricing. The price updates as visitors drag, per unit or by tier. Also in the Pricing Kit and the SaaS Kit.",
+      "when_to_use": [
+        "Pricing sections",
+        "Plan comparison tables"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/slider",
+      "buy_url": "https://buy.polar.sh/polar_cl_UXcgwNz7HktKk4bplDXsNXb5lC9qXaKunkH7L0UEZWy",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "article-toc",
+      "name": "Article TOC",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 9,
+      "category": "blog",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "blog",
+        "article",
+        "reading",
+        "content",
+        "toc"
+      ],
+      "summary": "An automatic table of contents with reading progress and minutes left. On phones it folds into a bar that shows the current section. Also in the Blog Kit.",
+      "when_to_use": [
+        "Blog and article pages",
+        "Long-form reading layouts"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/toc",
+      "buy_url": "https://buy.polar.sh/polar_cl_3tMbGAoZ57dbZRH6RXKq7PR3v3rBd9pmQktcx1Ikbqj",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "article-image-zoom",
+      "name": "Article Image Zoom",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 7,
+      "category": "blog",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "blog",
+        "article",
+        "reading",
+        "content",
+        "image",
+        "zoom"
+      ],
+      "summary": "Every image in your CMS blog posts opens full screen on click, with arrows, swipe and captions. Add it once to your post page. Pairs with Article TOC.",
+      "when_to_use": [
+        "Blog and article pages",
+        "Long-form reading layouts"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/demo-posts/image-zoom-demo",
+      "buy_url": "https://buy.polar.sh/polar_cl_UKniVP5Gve8hbBzWttlF8MtUBZ7CuCEwdMOie2p02hq",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "exit-offer-popup",
+      "name": "Exit Offer Popup",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 9,
+      "category": "sale",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "sale",
+        "offer",
+        "promo",
+        "conversion",
+        "exit",
+        "popup"
+      ],
+      "summary": "A popup that opens when a visitor is about to leave. Use the built-in card or your own Framer design. Also in the Sale Kit.",
+      "when_to_use": [
+        "Sale and launch campaigns",
+        "Conversion prompts"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/popup",
+      "buy_url": "https://buy.polar.sh/polar_cl_ItWJgISB0ATFY8RazIKlxO3hS4b5b48AYWmA20tMWeS",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "searchable-faq",
+      "name": "Searchable FAQ",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 9,
+      "category": "content",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "content",
+        "faq",
+        "tabs",
+        "section",
+        "searchable"
+      ],
+      "summary": "An FAQ list with search and category filters. Matching words are highlighted as visitors type. Also in the SaaS Kit and the Blog Kit.",
+      "when_to_use": [
+        "FAQ and feature sections",
+        "Content blocks with tabs or search"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/faq",
+      "buy_url": "https://buy.polar.sh/polar_cl_elaBALNqiwHJ3t1UITaL6u9uS7tjyav2d6qFs34no7L",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "sticky-cta-bar",
+      "name": "Sticky CTA Bar",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 5,
+      "category": "sale",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "sale",
+        "offer",
+        "promo",
+        "conversion",
+        "sticky",
+        "cta",
+        "bar"
+      ],
+      "summary": "A message and button that slide in after visitors scroll, and stay in view while they read. Also in the Sale Kit.",
+      "when_to_use": [
+        "Sale and launch campaigns",
+        "Conversion prompts"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/cta",
+      "buy_url": "https://buy.polar.sh/polar_cl_YfnD4GOhf8ifcqILb7iNku7JTwrUJlM5Ea4na2pHPKl",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "coupon-code-box",
+      "name": "Coupon Code Box",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 5,
+      "category": "sale",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "sale",
+        "offer",
+        "promo",
+        "conversion",
+        "coupon",
+        "code",
+        "box"
+      ],
+      "summary": "A coupon code that copies with one click. Hide it until the click, or end it on a date. Also in the Sale Kit.",
+      "when_to_use": [
+        "Sale and launch campaigns",
+        "Conversion prompts"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/coupon",
+      "buy_url": "https://buy.polar.sh/polar_cl_8gmwppx6PHh25N0lVmskI8whbKReGCsLaNX0U16CJPg",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "feature-tabs",
+      "name": "Feature Tabs",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 5,
+      "category": "content",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "content",
+        "faq",
+        "tabs",
+        "section",
+        "feature"
+      ],
+      "summary": "A feature list beside an image. The next feature opens by itself, with a progress bar. Also in the SaaS Kit.",
+      "when_to_use": [
+        "FAQ and feature sections",
+        "Content blocks with tabs or search"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/features",
+      "buy_url": "https://buy.polar.sh/polar_cl_JQd9AR6WvKrcdJv1Q1nghcm6eTlh3ATljZtcI2NG9p3",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "animated-chart",
+      "name": "Animated Chart",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 7,
+      "category": "data",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "data",
+        "chart",
+        "stats",
+        "metrics",
+        "animated"
+      ],
+      "summary": "Bar, line and donut charts that draw themselves when visitors scroll to them. Also in the SaaS Kit.",
+      "when_to_use": [
+        "Metrics and dashboard sections",
+        "Reporting and analytics pages"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/chart",
+      "buy_url": "https://buy.polar.sh/polar_cl_iToAGg9zaFa4bjDsJQCQIQnlQv7q1I560ISDV4M3N7f",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "synced-carousel",
+      "name": "Synced Carousel",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 7,
+      "category": "carousel",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "carousel",
+        "slider",
+        "gallery",
+        "scroll",
+        "synced"
+      ],
+      "summary": "A centered image carousel. Text and a progress bar anywhere on the page follow the slide in the middle.",
+      "when_to_use": [
+        "Image and logo carousels",
+        "Showcase sliders"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/carousel",
+      "buy_url": "https://buy.polar.sh/polar_cl_OqhqzV7I2h7A6o6V2Jb72UW5SNhHcZJaQ4GYv1E18nc",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "live-pricing-table",
+      "name": "Live Pricing Table",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 9,
+      "category": "pricing",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "pricing",
+        "plans",
+        "toggle",
+        "table",
+        "live"
+      ],
+      "summary": "A plan comparison table with a monthly / yearly toggle built in. On phones it becomes cards.",
+      "when_to_use": [
+        "Pricing sections",
+        "Plan comparison tables"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/table",
+      "buy_url": "https://buy.polar.sh/polar_cl_hPU7P5IUvjwXGHSMtZ9jh5hkcKWhBGruGfwHx2qOpzg",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "synced-deck",
+      "name": "Synced Deck",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 7,
+      "category": "carousel",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "carousel",
+        "slider",
+        "gallery",
+        "scroll",
+        "synced",
+        "deck"
+      ],
+      "summary": "Overlapping cards that spring apart around the one you point at. Photo cards and color cards in one deck.",
+      "when_to_use": [
+        "Image and logo carousels",
+        "Showcase sliders"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/deck",
+      "buy_url": "https://buy.polar.sh/polar_cl_YwkF3i9KDFlXfE23cEbDzUElmXTznPNb1JWaS0njZvU",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "quick-order-cart",
+      "name": "Quick Order Cart",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 19,
+      "category": "ecommerce",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "ecommerce",
+        "cart",
+        "order",
+        "shop",
+        "quick"
+      ],
+      "summary": "Add to Cart buttons and a cart drawer for any Framer site. Customers send you the whole order on WhatsApp or by email, with options, delivery fee and total. No store platform needed.",
+      "when_to_use": [
+        "Shop and product pages",
+        "Quick-order flows"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/quickordercart",
+      "buy_url": "https://buy.polar.sh/polar_cl_IFMqH57eUErzE37owTWDGcEbKwJHQZr4rIE16319500",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "store-locator-map",
+      "name": "Store Locator Map",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 19,
+      "category": "map",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "map",
+        "location",
+        "places",
+        "store",
+        "locator"
+      ],
+      "summary": "A searchable list next to an interactive map, connected to your Framer CMS. Price markers, your own cards, Framer filters, Near Me and open-now status. No API key needed.",
+      "when_to_use": [
+        "Store and office locators",
+        "Location lists and maps"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://store-locator-cms.framer.website",
+      "buy_url": "https://buy.polar.sh/polar_cl_BIspqjeAIwPdhLG09ydFDGkHH8C9dKtJYcYTi1mKc1N",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "store-locator-google-maps-edition",
+      "name": "Store Locator — Google Maps Edition",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 29,
+      "category": "map",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "map",
+        "location",
+        "places",
+        "store",
+        "locator",
+        "google",
+        "maps",
+        "edition"
+      ],
+      "summary": "The store locator on real Google Maps: street-level detail, satellite view, custom map styles and Street View links. Uses your own Google Maps API key.",
+      "when_to_use": [
+        "Store and office locators",
+        "Location lists and maps"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/google",
+      "buy_url": "https://buy.polar.sh/polar_cl_Ip7ShaL9h65Ahj7QVOdCm0LhUQF9ekBxUYpCy1vgKfJ",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "chapter-video-player",
+      "name": "Chapter Video Player",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 12,
+      "category": "media",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "media",
+        "image",
+        "video",
+        "compare",
+        "chapter",
+        "player"
+      ],
+      "summary": "A video player with chapters, captions, an end screen button and a mini player that keeps playing while visitors scroll.",
+      "when_to_use": [
+        "Image or video showcases",
+        "Before-and-after comparisons"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/video",
+      "buy_url": "https://buy.polar.sh/polar_cl_lVbVwSeoSQyRYHaOge7Age9nKsUGILvvW30z03E5ueD",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "column-switcher",
+      "name": "Column Switcher",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 9,
+      "category": "layout",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "layout",
+        "grid",
+        "columns",
+        "switch",
+        "column",
+        "switcher"
+      ],
+      "summary": "Lets visitors choose how many columns your own grid or CMS list shows. Their choice is remembered.",
+      "when_to_use": [
+        "Grid and column layouts",
+        "Comparing alternate arrangements"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/grid",
+      "buy_url": "https://buy.polar.sh/polar_cl_erfzS2vtQLJswnUdsMesDiXZ7DeR0Dlvm0I3B0BwXnf",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "synced-globe",
+      "name": "Synced Globe",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 9,
+      "category": "map",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "map",
+        "location",
+        "places",
+        "store",
+        "synced",
+        "globe"
+      ],
+      "summary": "A dotted globe of your offices with live local times, joined by lines. A list beside it turns the globe to any city.",
+      "when_to_use": [
+        "Store and office locators",
+        "Location lists and maps"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-universe-619242.framer.app/globe",
+      "buy_url": "https://buy.polar.sh/polar_cl_MiCWhRzThNmN4GwFyiPxX7B3Izm3yVYx8v6wS0nxWYW",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "glide-mega-menu",
+      "name": "Glide Mega Menu",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 12,
+      "category": "navigation",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "navigation",
+        "menu",
+        "scroll",
+        "nav",
+        "glide",
+        "mega"
+      ],
+      "summary": "A full mega menu navigation. One panel glides between menus and reshapes to fit, with icons, badges and a phone menu built in.",
+      "when_to_use": [
+        "Site navigation",
+        "Scroll helpers"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/menu",
+      "buy_url": "https://buy.polar.sh/polar_cl_x8wWZtjkdUW9Hwx3iMLryRpAd8XYc2YDsl9Wy1fSBbX",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "stay-quote-calendar",
+      "name": "Stay Quote Calendar",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 15,
+      "category": "booking",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "booking",
+        "calendar",
+        "quote",
+        "schedule",
+        "stay"
+      ],
+      "summary": "A price calendar for vacation rentals. Every night shows its price, booked dates and minimum stays are blocked, and guests send the full quote on WhatsApp or email.",
+      "when_to_use": [
+        "Booking and reservation pages",
+        "Service quote flows"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/stay",
+      "buy_url": "https://buy.polar.sh/polar_cl_KascMxz3MAK15pQoOUysEDqmFJtZTJFE4yVnF4ITWBZ",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "living-landscape-pro",
+      "name": "Living Landscape Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 12,
+      "category": "background",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "background",
+        "ambient",
+        "hero",
+        "scene",
+        "living",
+        "landscape",
+        "pro"
+      ],
+      "summary": "Five animated landscapes for your hero: desert, mountains, ocean, forest and snow. The sky follows the scroll, the visitor's clock or dark mode, with rain, snow, fog and aurora.",
+      "when_to_use": [
+        "Hero backgrounds",
+        "Ambient section backdrops"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/landscape",
+      "buy_url": "https://buy.polar.sh/polar_cl_kM50UFfDIux8IBcM7aKcl9Q0xHWTleT4H98yy3EA7Lz",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "stepwise-form-pro",
+      "name": "Stepwise Form Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 19,
+      "category": "forms",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "form",
+        "signup",
+        "lead",
+        "email",
+        "stepwise",
+        "pro"
+      ],
+      "summary": "A multi-step form with 18 field types, file uploads, conditions, a review step and clear error messages. It sends answers on its own to your inbox, Formspree, or a webhook like Make or Google Sheets.",
+      "when_to_use": [
+        "Lead and signup forms",
+        "Multi-step intake flows"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/forms",
+      "buy_url": "https://buy.polar.sh/polar_cl_3DHMnMceDgmDmtYiIcRdb1GoXy1hO9rDKGqSv1qkAA5",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "stepwise-form-for-framer-forms",
+      "name": "Stepwise Form for Framer Forms",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 19,
+      "category": "forms",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "form",
+        "signup",
+        "lead",
+        "email",
+        "stepwise",
+        "for",
+        "forms"
+      ],
+      "summary": "The Framer Marketplace edition. Drop it into a Framer Form and Framer sends the answers by email or to Google Sheets. 17 field types, conditions, a review step and clear error messages.",
+      "when_to_use": [
+        "Lead and signup forms",
+        "Multi-step intake flows"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/form",
+      "buy_url": "https://buy.polar.sh/polar_cl_K1FTyqRSoWvZAdZHwYjmuKDISCbJ4O97Z8jZI09RS1z",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "warp-scroll-gallery",
+      "name": "Warp Scroll Gallery",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 12,
+      "category": "gallery",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "gallery",
+        "grid",
+        "portfolio",
+        "filter",
+        "warp",
+        "scroll"
+      ],
+      "summary": "A full-screen gallery where panels tilt, curve and bend with scroll speed. Three layouts, video panels, a lightbox and progress dots are built in.",
+      "when_to_use": [
+        "Portfolio and showcase galleries",
+        "SaaS feature grids"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/warp",
+      "buy_url": "https://buy.polar.sh/polar_cl_dNAnpmlGboE2MPFuOT4KfaWePauA2JeGb3V5k2fgSSW",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "metric-counter-pro",
+      "name": "Metric Counter Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 12,
+      "category": "data",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "data",
+        "chart",
+        "stats",
+        "metrics",
+        "metric",
+        "counter",
+        "pro"
+      ],
+      "summary": "Animated counters with goal bars: count-up on scroll, per-metric formatting, progress bars, milestone markers, \"Goal reached\" badge and three layouts (Cards, Banner, Compare).",
+      "when_to_use": [
+        "Metrics and dashboard sections",
+        "Reporting and analytics pages"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/metric-counter-pro/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/metric",
+      "buy_url": "https://buy.polar.sh/polar_cl_0A525pKIee6arPIEWMXrSu7MlFTo7l8kWAt1X1RsTa9",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "3d-flipbook-pro",
+      "name": "3D Flipbook Pro",
+      "kind": "component",
+      "tier": "paid",
+      "price_usd": 15,
+      "category": "carousel",
+      "tags": [
+        "framer",
+        "code-component",
+        "framer-component",
+        "carousel",
+        "slider",
+        "gallery",
+        "scroll",
+        "flipbook",
+        "pro"
+      ],
+      "summary": "A 3D page-turn flipbook and carousel: drag or click to flip, keyboard support, autoplay toggle, dot/thumbnail strip, spread or single page, hardcover or softcover, light/dark themes.",
+      "when_to_use": [
+        "Image and logo carousels",
+        "Showcase sliders"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/components/3d-flipbook-pro/",
+      "demo_url": "https://joviseo-scroll-to-top.framer.website/flipbook",
+      "buy_url": "https://buy.polar.sh/polar_cl_quhtmCb49g0eiLv4yyhTv6rjwwvif0ybErlWh1to2IO",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "veloce-launchpad",
+      "name": "Veloce Launchpad",
+      "kind": "template",
+      "tier": "paid",
+      "price_usd": 49,
+      "category": "saas",
+      "tags": [
+        "framer",
+        "template",
+        "saas",
+        "landing",
+        "veloce",
+        "launchpad"
+      ],
+      "summary": "A premium AI SaaS landing page template for Framer. Dark navy, electric-indigo launchpad with ten sections, an interactive product demo, a Monthly / Yearly pricing toggle and an FAQ accordion.",
+      "when_to_use": [
+        "SaaS landing pages",
+        "Startup marketing sites"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://veloce-ai.framer.website",
+      "buy_url": "https://buy.polar.sh/polar_cl_qlC4IlYCtineJdjv3ygk4VeopbCy4N1W5VDpF3ljl0K",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "notewell-journal",
+      "name": "Notewell Journal",
+      "kind": "template",
+      "tier": "paid",
+      "price_usd": 49,
+      "category": "blog",
+      "tags": [
+        "framer",
+        "template",
+        "blog",
+        "article",
+        "reading",
+        "content",
+        "notewell",
+        "journal"
+      ],
+      "summary": "A calm, editorial blog and help center for small SaaS products. Home, Blog with CMS post page, Help center, Changelog, About and 404.",
+      "when_to_use": [
+        "Blog and article pages",
+        "Long-form reading layouts"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://notewell-journal.framer.website",
+      "buy_url": "https://buy.polar.sh/polar_cl_iqLiqDSglmlyixu1rZSsps9pFAaLQ9NwhsuKX3VJGgg",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "nestwell",
+      "name": "Nestwell",
+      "kind": "template",
+      "tier": "paid",
+      "price_usd": 59,
+      "category": "booking",
+      "tags": [
+        "framer",
+        "template",
+        "booking",
+        "calendar",
+        "quote",
+        "schedule",
+        "nestwell"
+      ],
+      "summary": "A calm direct-booking website for guesthouses, B&Bs and holiday homes, with a price calendar on every room.",
+      "when_to_use": [
+        "Booking and reservation pages",
+        "Service quote flows"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://nestwell-stay.framer.website",
+      "buy_url": "https://buy.polar.sh/polar_cl_IhBHpwxxeoDEl8y9vvJxiClCwGBiAmXUYQdRR17xxii",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "linden-cove",
+      "name": "Linden Cove",
+      "kind": "template",
+      "tier": "paid",
+      "price_usd": 59,
+      "category": "booking",
+      "tags": [
+        "framer",
+        "template",
+        "booking",
+        "calendar",
+        "quote",
+        "schedule",
+        "linden",
+        "cove"
+      ],
+      "summary": "Guesthouse direct-booking Framer template (9 routes, CMS room pages, price calendar, 10 languages) — Nestwell V2.",
+      "when_to_use": [
+        "Booking and reservation pages",
+        "Service quote flows"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": null,
+      "demo_url": "https://cultural-triceratops-842514.framer.app",
+      "buy_url": "https://buy.polar.sh/polar_cl_lfjjTaZbZ03Cywv2e1u0qNMFkwaLOgpzxJFHB2vGpF9",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "seo-and-meta-audit-pro",
+      "name": "SEO & Meta Audit Pro",
+      "kind": "plugin",
+      "tier": "paid",
+      "price_usd": 19,
+      "category": "plugin",
+      "tags": [
+        "framer",
+        "plugin",
+        "seo",
+        "and",
+        "meta",
+        "audit",
+        "pro"
+      ],
+      "summary": "A Framer plugin that audits your project for SEO and accessibility: a 0–100 score, heading order, image alt text, CMS slugs and a JSON-LD generator. Pro adds the full CSV or Markdown report and one-click JSON-LD insert into project custom code.",
+      "when_to_use": [],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/plugins/seo-meta-audit-pro/",
+      "demo_url": null,
+      "buy_url": "https://buy.polar.sh/polar_cl_HVdzwJBvyCEBqrlPrWNTRvD2AzqAxQF2Rausq0HWN7j",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "style-guide-generator",
+      "name": "Style Guide Generator",
+      "kind": "plugin",
+      "tier": "paid",
+      "price_usd": 15,
+      "category": "styles",
+      "tags": [
+        "framer",
+        "plugin",
+        "styles",
+        "tokens",
+        "design-system",
+        "style",
+        "guide",
+        "generator"
+      ],
+      "summary": "A Framer plugin that turns your Color Styles and Text Styles into a living style guide: light and dark swatches, typography specimens, token previews and a style audit. Pro exports CSS variables, Tailwind and Design Tokens files and builds a guide frame on your canvas.",
+      "when_to_use": [
+        "Design system audits",
+        "Style guide generation"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/plugins/style-guide-generator/",
+      "demo_url": null,
+      "buy_url": "https://buy.polar.sh/polar_cl_1Mxk5qm0XlguYham8wAGUaa27y1oS2k6ivikS1mJTKC",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "cms-bulk-inspector-cleaner",
+      "name": "CMS Bulk Inspector & Cleaner",
+      "kind": "plugin",
+      "tier": "paid",
+      "price_usd": 15,
+      "category": "cms",
+      "tags": [
+        "framer",
+        "plugin",
+        "cms",
+        "content",
+        "cleanup",
+        "bulk",
+        "inspector",
+        "cleaner"
+      ],
+      "summary": "Scans every CMS collection for empty required/text fields, duplicate or badly formed slugs, missing image alt text and summary length, with per-issue fix guidance, safe fixes and CSV/JSON reports (Pro).",
+      "when_to_use": [
+        "CMS clean-up",
+        "Bulk content inspection"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/plugins/cms-bulk-inspector-cleaner/",
+      "demo_url": null,
+      "buy_url": "https://buy.polar.sh/polar_cl_HuS8pqsALT1qPlH1QYr7LSLFiXQrFztFvKK4E2AulVP",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    },
+    {
+      "id": "asset-image-size-auditor",
+      "name": "Asset & Image Size Auditor",
+      "kind": "plugin",
+      "tier": "paid",
+      "price_usd": 12,
+      "category": "media",
+      "tags": [
+        "framer",
+        "plugin",
+        "media",
+        "image",
+        "video",
+        "compare",
+        "asset",
+        "size",
+        "auditor"
+      ],
+      "summary": "Scans canvas frame backgrounds and CMS image fields for missing or long alt text, files over 300KB or 2560px, upscaled or oversized images, aspect mismatches and GIF/BMP/TIFF/ICO, with fix guidance, an optimisation checklist and CSV/JSON reports (Pro).",
+      "when_to_use": [
+        "Image or video showcases",
+        "Before-and-after comparisons"
+      ],
+      "when_not_to_use": "Skip it if the 10 free components cover the job, or if you only need one small effect on one page.",
+      "framer_marketplace_url": "https://www.framer.com/marketplace/plugins/asset-image-size-auditor/",
+      "demo_url": null,
+      "buy_url": "https://buy.polar.sh/polar_cl_eQqKcKdB20Wfu51wC7j7HccrNv9NTbQjyDSKy01HPQW",
+      "updated": "2026-12-26",
+      "install": {
+        "type": "after_purchase"
+      }
+    }
+  ]
+}

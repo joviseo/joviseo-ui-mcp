@@ -1,0 +1,71 @@
+{
+  "name": "joviseo-ui-mcp",
+  "version": "0.1.0",
+  "description": "Free Framer components, the full Joviseo catalog, and the design rules behind them — an MCP server for Claude Code, Cursor and Windsurf. No API key, no LLM.",
+  "license": "MIT",
+  "author": "Joviseo",
+  "homepage": "https://github.com/joviseo/joviseo-ui-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joviseo/joviseo-ui-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joviseo/joviseo-ui-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "framer",
+    "framer-components",
+    "ui-components",
+    "design-rules",
+    "design-system",
+    "claude-code",
+    "cursor",
+    "windsurf"
+  ],
+  "type": "module",
+  "bin": {
+    "joviseo-ui-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "exports": {
+    ".": "./dist/stdio.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "guides",
+    "README.md",
+    "LICENSE",
+    "llms.txt",
+    "smithery.yaml",
+    "Dockerfile",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/stdio.js",
+    "start:http": "node dist/http.js",
+    "dev": "tsx src/stdio.ts",
+    "catalog": "node scripts/build-catalog.mjs",
+    "test": "npm run build && node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "guard": "node scripts/guard-check.mjs",
+    "prepublishOnly": "npm run test",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

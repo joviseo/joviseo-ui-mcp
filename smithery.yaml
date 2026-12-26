@@ -1,0 +1,15 @@
+# Smithery configuration — https://smithery.ai/docs/build/project-config
+#
+# Joviseo UI MCP runs over stdio and needs no API key or secrets, so the config
+# schema is empty. It runs straight from GitHub with npx (npm publish is optional).
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'github:joviseo/joviseo-ui-mcp']
+    })
